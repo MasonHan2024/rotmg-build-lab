@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RotMG build lab</title>
+<meta name="description" content="Compare Realm of the Mad God builds, calculate DPS, check drops and enchantments, and download the offline tools.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <strong class="brand"><i id="logo" class="sp"></i>RotMG build lab</strong>
+    <nav aria-label="Sections">
+      <button id="tab-guide" data-tab="guide">Meta builds</button>
+      <button id="tab-calc" data-tab="calc">DPS calculator <span id="calcCount" class="count"></span></button>
+      <button id="tab-realm" data-tab="realm">Realm</button>
+      <button id="tab-gloss" data-tab="gloss">Glossary</button>
+      <button id="tab-scale" data-tab="scale">Scaling</button>
+      <button id="tab-arts" data-tab="arts">Enchanting items</button>
+      <button id="tab-puzzle" data-tab="puzzle">Shatters puzzle</button>
+      <button id="tab-downloads" data-tab="downloads"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Downloads</button>
+      <button id="tab-about" data-tab="about">How it works</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main"><p id="loading">Loading game data…</p></main>
+<dialog id="picker" aria-labelledby="pickTitle">
+  <div class="phead"><h2 id="pickTitle"></h2><button id="pickClose" class="ghost">Close</button></div>
+  <input id="pickSearch" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off">
+  <p id="pickNote" class="muted"></p>
+  <div id="pickList"></div>
+</dialog>
+<dialog id="entry" aria-labelledby="entT">
+  <div class="phead"><button id="entBack" class="ghost">Back</button><button id="entClose" class="ghost">Close</button></div>
+  <div id="entBody"></div>
+</dialog>
+<div id="itip" role="tooltip" popover="manual"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
