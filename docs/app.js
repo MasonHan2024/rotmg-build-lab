@@ -138,15 +138,16 @@ function downloads(){
   const icon=$('#tab-downloads svg').outerHTML;
   const sprite=name=>sp(D.classes.find(c=>c.n===name).x,64);
   main.innerHTML=`<h1>Downloads</h1>
-    <p class="muted dl-intro">Both tools work offline without a game account.</p>
+    <p class="muted dl-intro">The source code and the build lab work offline without a game account.</p>
     <div class="dl-grid">
       <article class="panel dl-card" aria-labelledby="source-title">
         <header>${sprite('Rogue')}<div><h2 id="source-title">GigaDodger</h2>
           <p class="small muted">v1.5.0 · Offline source code</p></div></header>
         <p>Compare eight dodge presets on the same projectile crossing, or run the party and portal simulations.</p>
-        <p class="muted small">Includes C++ and JavaScript source, tests and build instructions. No game client or installer is included.</p>
+        <p class="muted small">The source ZIP includes C++ and JavaScript source, tests and build instructions. The portable ZIP is the ready-to-run Windows package: extract it and run <strong>Start GigaDodger.cmd</strong>. No game client is included.</p>
         <div class="dl-actions">
           <a class="dl-button primary" href="${base}downloads/GigaDodger-1.5.0-source.zip" download>${icon}Download source ZIP</a>
+          <a class="dl-button" href="https://github.com/MasonHan2024/rotmg-build-lab/releases/download/gigadodger-1.5.0-portable/GigaDodger-1.5.0-portable.zip">${icon}Download portable ZIP (Windows, 142 MB)</a>
           <a href="https://github.com/MasonHan2024/gigadodger-public/tree/fb6bddae288db97271b02a44ff6d60f0a278d157" target="_blank" rel="noopener">View on GitHub</a>
         </div>
       </article>
